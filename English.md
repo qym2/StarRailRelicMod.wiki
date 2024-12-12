@@ -1,13 +1,13 @@
-![开拓，星遗泰拉 ！](https://raw.githubusercontent.com/qym2/StarRailRelicMod/refs/heads/main/StarRailRelic/icon_workshop.png)
-# 开拓，星遗泰拉 ！
+![Trailblaze: TerraRail! ](https://raw.githubusercontent.com/qym2/StarRailRelicMod/refs/heads/main/StarRailRelic/icon_workshop.png)
+# Trailblaze: TerraRail! 
 
-## 简介
-[开拓，星遗泰拉 ！](https://steamcommunity.com/sharedfiles/filedetails/?id=3374564713)是一个为游戏添加拓展内容的Mod，内容以[崩坏：星穹铁道](https://sr.mihoyo.com/)为原型，添加了一系列遗器，旨在增强游戏的多样性和乐趣。玩家可以通过探索、挑战不同的环境和敌人，收集和强化遗器，以提升角色的能力和战斗效果。  
-（小声bb：在去年我还发布过一个[星穹铁道mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3212263371)（[mod展示视频1](https://www.bilibili.com/video/BV17q421w7za),[mod展示视频2](https://www.bilibili.com/video/BV1s5gueDEKq)），但是由于像素画太难画以及时间不是很充裕，于是便没有更新了，但是后面时间充裕了应该会把旧mod的内容搬进来并且进行优化）。
+## Introduction
+[Trailblaze: TerraRail! ](https://steamcommunity.com/sharedfiles/filedetails/?id=3374564713) is a Mod that adds expanded content to the game. The content is based on [Honkai: Star Rail](https://sr.mihoyo.com/) as a prototype, adding a series of relics to enhance the diversity and fun of the game. Players can explore and challenge different environments and enemies, and collect and strengthen relics to improve the character's abilities and combat effects.  
+(Small voice: I also released a [Star Rail mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3212263371) last year ([mod display video 1](https://www.bilibili.com/video/BV17q421w7za), [mod display video 2](https://www.bilibili.com/video/BV1s5gueDEKq)), but because pixel art is too difficult to draw and there is not enough time, there is no update, but there will be plenty of time later. The content of the old mod should be moved in and optimized).
 
-## 遗器介绍
+## Introduction to relics
 
-打开背包后即可点击按钮![](https://raw.githubusercontent.com/qym2/StarRailRelicMod/refs/heads/main/StarRailRelic/Assets/Textures/RelicButton.png)装备遗器，或在控件中绑定按钮来快捷打开（默认为R)。
+After opening the backpack, you can click the button![](https://raw.githubusercontent.com/qym2/StarRailRelicMod/refs/heads/main/StarRailRelic/Assets/Textures/RelicButton.png) Equip the relic, or bind it to the control Set button to quickly open (default is R).
 
 ### 遗器获取
 
